@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Neon Esports</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#0b0f1a;color:#fff;overflow-x:hidden}
+
+/* HEADER */
+header{
+  height:60px;
+  background:#000;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 15px;
+}
+header img{height:40px}
+.menu-btn{font-size:28px;cursor:pointer}
+
+/* SIDEBAR */
+.sidebar{
+  position:fixed;
+  top:0;right:-260px;
+  width:260px;height:100vh;
+  background:#0e1326;
+  padding:20px;
+  transition:0.3s;
+  z-index:1000;
+}
+.sidebar.active{right:0}
+.sidebar h3{
+  margin-bottom:20px;
+  text-align:center;
+  color:#00f2ff;
+}
+.sidebar a{
+  display:block;
+  padding:14px;
+  margin-bottom:10px;
+  background:#11183a;
+  border-radius:10px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:500;
+}
+.sidebar a:hover{background:#1b2480}
+
+/* HERO */
+.hero{
+  min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  background:linear-gradient(135deg,#0b0f1a,#121a3a);
+}
+.hero img{
+  width:220px;
+  margin-bottom:20px;
+}
+.hero h1{font-size:38px}
+.hero p{color:#ccc;margin:10px 0 25px}
+
+/* BUTTONS */
+.btn{
+  width:230px;
+  padding:15px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  display:block;
+  margin-bottom:15px;
+}
+.download{
+  background:linear-gradient(90deg,#00f2ff,#ff00c8);
+  color:#fff;
+}
+.support{
+  border:2px solid #00f2ff;
+  color:#fff;
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  color:#aaa;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="https://ik.imagekit.io/vmz093ixr/Neon.jpg?updatedAt=1770540506537">
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+<h3>Neon Esports</h3>
+
+<a href="https://drive.google.com/uc?export=download&id=1ehwbbeLyW325EZdnpgKqXciFqPqQDKRu" download>📥 Download APK</a>
+
+<a href="mailto:neonesportshelps@gmail.com?subject=Neon%20Esports%20Support">
+📧 Help & Support
+</a>
+
+<a href="https://youtube.com/@banistergamer?si=3KDcu3Ke_AdkrCp-" target="_blank">
+▶ YouTube
+</a>
+
+<a href="https://www.instagram.com/banistergamer?igsh=bjY5MWV6NHZvYzg4" target="_blank">
+📸 Instagram
+</a>
+
+<a href="https://whatsapp.com/channel/0029Vb9AQ2h5vKA9bFWnhS27" target="_blank">
+💬 WhatsApp
+</a>
+
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<img src="https://ik.imagekit.io/vmz093ixr/Neon.jpg?updatedAt=1770540506537">
+<h1>Neon Esports</h1>
+<p>Play tournaments • Compete • Earn Rewards</p>
+
+<a href="https://drive.google.com/uc?export=download&id=1ehwbbeLyW325EZdnpgKqXciFqPqQDKRu" class="btn download" download>
+Download APK
+</a>
+
+<a href="mailto:neonesportshelps@gmail.com?subject=Neon%20Esports%20Support"
+class="btn support">
+Help & Support
+</a>
+</div>
+
+<footer>
+© 2026 Neon Esports • All Rights Reserved
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("sidebar").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
